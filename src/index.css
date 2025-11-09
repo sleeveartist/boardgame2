@@ -60,8 +60,8 @@ body.dark-theme {
   border: 3px solid rgb(34, 25, 160);
   background-color: #007bc7;
   color: aliceblue;
-  font-size: 2rem;
-  font-weight: 300;
+  font-size: 1.6rem;
+  font-weight: 600;
   cursor: pointer;
   padding-top: 1rem;
   padding-bottom: 1rem;
